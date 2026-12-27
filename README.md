@@ -2,7 +2,12 @@
 
 Sistema web de gestión de servicios de alimentación universitaria para el PoliComedor de la Escuela Politécnica Nacional. Proyecto del Grupo 2, Metodologías Ágiles.
 
-## Sprint 1 (4 al 8 de enero de 2027)
+## Sprint 1 del Release 1
+
+- **Inicio:** lunes 28 de diciembre de 2026.
+- **Finalización:** viernes 1 de enero de 2027.
+- **Jornadas de trabajo:** lunes, martes y miércoles. El jueves y el viernes no son laborables.
+- **Sprint Review y Sprint Retrospective:** miércoles 30 de diciembre.
 
 **Sprint Goal.** Publicar el menú del día para ofrecer a los estudiantes una oferta consultable y protegida.
 
